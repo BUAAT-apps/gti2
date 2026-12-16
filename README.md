@@ -9,7 +9,7 @@ GTI 2 es el segundo parcial de Recursos Informativos para la Traducción e Inter
 *GTI 2 is a one-hour, multiple-choice midterm exam played as a top-down driving game set in Granada: students drive to the Faculty, find the two exam rooms and hand in their work at the Mirador de San Nicolás.*
 
 - **Para jugar / Play**: https://buaat-apps.github.io/gti2/
-- **DOI**: el que figura en la ficha de Zenodo de esta versión
+- **DOI**: versión 1.0 https://doi.org/10.5281/zenodo.25297954 · todas las versiones / all versions https://doi.org/10.5281/zenodo.25297953
 
 ## El examen
 
@@ -37,7 +37,7 @@ Daniel Torres-Salinas, Universidad de Granada. [ORCID 0000-0001-8790-3314](https
 
 ## Cómo citar / How to cite
 
-Torres-Salinas, D. (2026). GTI 2: examen-videojuego de Recursos Informativos para la Traducción e Interpretación [videojuego educativo], versión 1.0. Universidad de Granada. Zenodo.
+Torres-Salinas, D. (2026). GTI 2: examen-videojuego de Recursos Informativos para la Traducción e Interpretación [videojuego educativo], versión 1.0. Universidad de Granada. Zenodo. https://doi.org/10.5281/zenodo.25297954
 
 ## Uso de inteligencia artificial / Use of AI
 
