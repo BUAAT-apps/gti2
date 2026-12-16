@@ -1,0 +1,25 @@
+{
+  "title": "GTI 2: examen-videojuego de Recursos Informativos para la Traducción e Interpretación",
+  "upload_type": "software",
+  "description": "<p>GTI 2 es un examen tipo test en forma de videojuego para la asignatura Recursos Informativos para la Traducción e Interpretación (RITI), del Grado en Traducción e Interpretación de la Universidad de Granada. Es el segundo parcial del curso 2026-2027 (temas 3 a 6). El estudiante elige personaje, coge un coche en el Campus de Cartuja, busca en la Facultad las salas del examen teórico (25 preguntas) y del práctico (10 consultas en fuentes reales) y entrega en mano en el Mirador de San Nicolás, en una hora.</p><p>Funciona en el navegador, en un solo archivo HTML y sin servidor: las respuestas se quedan en el equipo del estudiante, que al terminar descarga un PDF con su resultado.</p><p>Para jugar: <a href=\"https://buaat-apps.github.io/gti2/\">https://buaat-apps.github.io/gti2/</a>.</p>",
+  "version": "1.0",
+  "creators": [
+    {
+      "name": "Torres-Salinas, Daniel",
+      "affiliation": "Universidad de Granada",
+      "orcid": "0000-0001-8790-3314"
+    }
+  ],
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "language": "spa",
+  "keywords": [
+    "gamificación",
+    "evaluación",
+    "videojuego educativo",
+    "traducción e interpretación",
+    "recursos informativos",
+    "industrias culturales",
+    "docencia universitaria"
+  ]
+}

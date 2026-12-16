@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Si usas GTI 2, cítalo así. / If you use GTI 2, please cite it as below."
+type: software
+title: "GTI 2: examen-videojuego de Recursos Informativos para la Traducción e Interpretación"
+version: "1.0"
+date-released: 2026-12-16
+license: CC-BY-NC-ND-4.0
+url: "https://buaat-apps.github.io/gti2/"
+repository-code: "https://github.com/BUAAT-apps/gti2"
+authors:
+  - family-names: "Torres-Salinas"
+    given-names: "Daniel"
+    affiliation: "Universidad de Granada"
+    orcid: "https://orcid.org/0000-0001-8790-3314"
+keywords:
+  - gamificación
+  - evaluación
+  - videojuego educativo
+  - traducción e interpretación
+  - recursos informativos
+  - industrias culturales
+  - docencia universitaria
